@@ -1,6 +1,0 @@
-discord.py>=2.6
-python-dotenv
-flask
-Pillow
-aiohttp
-psycopg[binary]>=3.2
